@@ -32,10 +32,9 @@
 const akshat = {
   role: "Final-year E&TC student, Pune",
   builds: ["ESP32 systems", "LiFi", "REST APIs", "CV tools"],
-  learning: ["AUTOSAR", "MISRA-C", "ISO 26262"],
   runs: ["Visdom Studios", "Gymophilic", "Creatively Lensed"],
   achievement: "AIR 17, NEC IIT Bombay",
-  lookingFor: "AI / data / embedded roles",
+  lookingFor: "Full Stack / data / embedded roles",
 };
 ```
 
