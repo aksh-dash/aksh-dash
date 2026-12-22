@@ -6,7 +6,7 @@
 
 <br/>
 
-[![LinkedIn](https://img.shields.io/badge/LINKEDIN-000000?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/YOUR-HANDLE](https://www.linkedin.com/in/akshat-dange-324836290/))
+[![LinkedIn](https://img.shields.io/badge/LINKEDIN-000000?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/akshat-dange-324836290/)
 [![Portfolio](https://img.shields.io/badge/PORTFOLIO-000000?style=for-the-badge&logo=googlechrome&logoColor=white)](https://creative-portfolio-nine-eta.vercel.app/)
 [![Instagram](https://img.shields.io/badge/CREATIVELYLENSED-000000?style=for-the-badge&logo=instagram&logoColor=white)](https://instagram.com/creativelylensed)
 [![Gmail](https://img.shields.io/badge/GMAIL-000000?style=for-the-badge&logo=gmail&logoColor=white)](mailto:dange.akshat2107@gmail.com)
