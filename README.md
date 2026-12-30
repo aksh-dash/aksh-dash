@@ -15,7 +15,7 @@
 
 ---
 
-<h2 align="center">Namaste 👋 I'm Akshat</h2>
+<h2 align="center">Namaste 🙏 I'm Akshat</h2>
 
 ---
 
